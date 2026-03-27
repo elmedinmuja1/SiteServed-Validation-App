@@ -1,0 +1,16 @@
+{
+    "SiteServedSettings" : {
+
+    "skiprows" : 14,
+    "Start_Column" : 1, 
+    "End_Column" : 34,
+    "Data_Starts" : 16,
+    "Tab_Name": "Site Served",
+    "StartRow" : 16,
+    "Valid_File_Extensions": [".xlsx", ".xls", ".csv"],
+    "SiteServedtemplateURL":"https://groupm-assets.s3.us-east-2.amazonaws.com/s3fs-public/GroupM%20All%20Agencies%20SiteServedDataTemplateLink.xlsx",
+    "Special_characters":"[@#$%^&*]"
+
+}
+
+}

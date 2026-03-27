@@ -1,0 +1,52 @@
+
+{
+    "SSHeaders" : 
+    ["Delivery Date", "Advertiser Name", "Site Name", "Campaign Name", "Package Name", "Prisma Placement ID", 
+    "Ad Server Placement ID", "Ad Server Placement Name", "Creative Name", "Currency", "Cost Method",
+    "Buying Unit Type", "Spend", "Impressions", "Clicks", "Video Starts", "Video First Quartiles",
+    "Video Midpoints", "Video Third Quartiles", "Video Completes", "Groupm Billable Impressions", 
+    "Total Impressions Analyzed", "Filtered Impressions Analyzed", "Valid Impressions", 
+    "Groupm Measurable Impressions", "Groupm Viewable Impressions", "Buying Action Description",
+    "Buying Action Value", "Engagements", "Custom Action 1", "Custom Action 2", "Custom Action 3",
+    "Custom Action 4", "Custom Action 5", "Custom Action 6", "Custom Action 7", "Custom Action 8", 
+    "Custom Action 9", "Custom Action 10", "Campaignid", "Packageid", "Adid", "Creative ID", "Creative Size",
+    "Averagetimespent", "Averagevideoviewtime", "Collapses", "Comments", "Downloads", "Expansions",
+    "Follow-Fans", "Hovers", "Installs", "Leads", "Likes", "Newsletter Opens", "Newsletter Sends",
+    "Registrations", "Sale-Bookings", "Shares", "Swipes", "Totalpageviews", "Uniquepageviews(Daily)",
+    "Uploads", "Videomutes", "Videopauses", "Videoplays", "Videoreplays", "Videoresumes", "Videoskips",
+    "Videoun-Mutes","GroupM Billable Impressions","Total Impressions Analyzed","Filtered Impressions Analyzed",
+    "Valid Impressions","GroupM Measurable Impressions","GroupM Viewable Impressions"
+],
+    "SSCustomActions": [
+            "Custom Action 1", "Custom Action 2", "Custom Action 3", "Custom Action 4", "Custom Action 5", 
+            "Custom Action 6", "Custom Action 7", "Custom Action 8", "Custom Action 9", "Custom Action 10", 
+            "Campaignid", "Packageid", "Adid", "Creative ID", "Creative Size", "Averagetimespent", 
+            "Averagevideoviewtime", "Collapses", "Comments", "Downloads", "Expansions", "Follow-Fans", 
+            "Hovers", "Installs", "Leads", "Likes", "Newsletter Opens", "Newsletter Sends", "Registrations", 
+            "Sale-Bookings", "Shares", "Swipes", "Totalpageviews", "Uniquepageviews(Daily)", "Uploads", "Videomutes",
+            "Videopauses", "Videoplays", "Videoreplays", "Videoresumes", "Videoskips", "Videoun-Mutes"
+],
+    "SSRequiredFields": [
+        "Delivery Date", "Advertiser Name", "Site Name", "Campaign Name","Ad Server Placement ID", 
+        "Ad Server Placement Name", "Cost Method", "Buying Unit Type","Impressions", "Clicks"
+],
+    "SSVideoMetrics":["Video Starts",
+                    "Video First Quartiles",
+                    "Video Midpoints", 
+                    "Video Third Quartiles",
+                    "Video Completes"
+],
+    "SSCampaignDetails":[
+        "Delivery Date", "Advertiser Name", "Site Name", "Campaign Name",
+        "Ad Server Placement ID", "Ad Server Placement Name"
+],
+"SSNewsletter":[
+                "Newsletter Sends",
+                "Newsletter Opens"
+],
+"SSDelivery":[
+                "Impressions",
+                "Clicks"
+]
+
+}

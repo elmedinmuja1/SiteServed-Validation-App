@@ -1,0 +1,31 @@
+Custom Actions
+    Newsletter Sends > Newsletter Opens
+
+
+
+Video
+    Video Starts > Video First Quartile [25%] > Video Midpoints [50%] > Video Third Quartile [75%] > Video Completes
+
+
+
+Delivery
+    Impressions > Clicks
+
+
+Tab Name = Site Served
+
+Clean up:
+    Clean blank rows
+    Remove rows with no metric data
+
+Cost methods:
+    Cost methods for placement names in Site Served file must match what is in prisma.
+
+Placement Name:
+
+
+Placement ID:
+
+Placement or Package Type:
+    Cannot be 'Package' or 'Standalone'
+    

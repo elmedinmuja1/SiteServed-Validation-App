@@ -1,0 +1,5 @@
+Goal : 
+
+    an all in one workspace for all functions that check for invalid inputs, or fixes the issues (copying data over to a blank template)
+
+
